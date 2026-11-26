@@ -1,4 +1,4 @@
-# Windows-Sandbox-Guide
+# Windows Sandbox Guide
 
 # Check for your system requirements
 
