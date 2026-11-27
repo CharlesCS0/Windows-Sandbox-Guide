@@ -7,6 +7,9 @@
 
 # How to get to the Windows Features menu
 
+![Task Bar](./Task%20Bar.png)
+
+![Windows Features](./Windows%20Features.png)
 
 # How to configure an .wsb file for your Windows Sandbox
 
