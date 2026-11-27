@@ -2,7 +2,7 @@
 
 # Check for your system requirements
 
-![Windows 11 Pro] (https://github.com/CharlesCS0/Windows-Sandbox-Guide/blob/6848bbcd967125103aed5dc179caad29f508563b/Windows%2011%20Pro.png)
+![Windows 11 Pro](./Windows%2011%20Pro.png)
 
 
 # How to get to the Windows Features menu
