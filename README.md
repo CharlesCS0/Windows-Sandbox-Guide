@@ -62,6 +62,9 @@ The default configuration should have 4gb (4096mb) ram and has no features like 
 # How to configure an .wsb file for your Windows Sandbox
 
 
+# How to use your configuration
+
+
 # My configuration 
 
 If you want to have a pre configured Windows Sandbox you can go to the link below:
