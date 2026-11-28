@@ -4,7 +4,7 @@
 
 - Windows Sandbox is not available for the home versions of Windows 10 or 11.
 
-- This guide uses images off a Windows 11 operating system and does have any reference images for Windows 10.
+- This guide uses images off a Windows 11 operating system and does have any reference images for Windows 10. The commands provided will be provided will work on Windows 10
 
 # Check for your system requirements
 
@@ -37,6 +37,7 @@ Use the images below as reference points to help.
 
 # How to get to the Windows Features menu
 
+After confirming what verison of Windows 10 or 11 you are 
 ![Task Bar](./Task%20Bar.png)
 
 ![Windows Features](./Windows%20Features.png)
