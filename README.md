@@ -37,7 +37,12 @@ Use the images below as reference points to help.
 
 # How to get to the Windows Features menu
 
-After confirming what verison of Windows 10 or 11 you are 
+After confirming what version of the Windows Operating System you are running. Type the following in the search button
+```
+Turn Windows features on or off
+```
+
+
 ![Task Bar](./Task%20Bar.png)
 
 ![Windows Features](./Windows%20Features.png)
