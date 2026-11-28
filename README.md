@@ -1,5 +1,3 @@
-<img width="1533" height="967" alt="image" src="https://github.com/user-attachments/assets/0af121cf-15eb-4a0a-b7e0-7933697e3d47" /># Windows Sandbox Guide
-
 # Disclaimer
 
 - Windows Sandbox is not available for the home versions of Windows 10 or 11.
