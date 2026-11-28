@@ -24,6 +24,12 @@ OS Name:                       Microsoft Windows 11 Pro
 
 ### Graphical user interface (GUI)
 
+You can either right click the Windows logo in the task bar or type up settings in search to get to the settings app. 
+
+Once in the settings app on the left hand side there is a button called "System" then you go to "Activation".
+
+Use the images below as reference points to help.
+
 ![Settings](./Settings.png)
 
 ![Windows 11 Pro](./Windows%2011%20Pro.png)
