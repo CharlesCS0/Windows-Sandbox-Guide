@@ -48,7 +48,7 @@ After enabling Windows Sandbox you will need to restart your system.
 
 ![Windows Features](./Windows%20Features.png)
 
-# How to configure an .wsb file for your Windows Sandbox
+# Testing if Windows Sandbox is on your system
 
 To test Windows Sandbox is in stored go to the search bar and type
 ```
@@ -58,6 +58,9 @@ Windows Sandbox
 The default configuration should have 4gb (4096mb) ram and has no features like protected client or a file path to your system.
 
 ![Default](./Default.png)
+
+# How to configure an .wsb file for your Windows Sandbox
+
 
 # My configuration 
 
