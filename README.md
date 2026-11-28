@@ -88,6 +88,8 @@ https://github.com/CharlesCS0/Windows-Sandbox-8GB
 
 # Links
 
-Microsoft - https://learn.microsoft.com/en-us/windows/client-management/client-tools/windows-version-search
+Microsoft - System Requirements - https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install
 
-Microsoft - https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
+Microsoft - Enable/Disable/change features - https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
+
+Video - https://www.youtube.com/watch?v=v7crnKhSLws
