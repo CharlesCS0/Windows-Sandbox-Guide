@@ -8,6 +8,22 @@
 
 # Check for your system requirements
 
+### Command-line Interface (CLI) 
+
+Copy and paste this command in either PowerShell or Command Prompt
+
+```
+systeminfo | findstr /B /C:"OS Name" /B /C:"OS Version"
+```
+
+The result should show a row that has contains the operating system version 
+
+```
+OS Name:                       Microsoft Windows 11 Pro
+```
+
+### Graphical user interface (GUI)
+
 ![Settings](./Settings.png)
 
 ![Windows 11 Pro](./Windows%2011%20Pro.png)
@@ -26,3 +42,7 @@
 
 If you want to have a pre configured Windows Sandbox you can go to the link below:
 https://github.com/CharlesCS0/Windows-Sandbox-8GB
+
+# Links
+
+Microsoft - https://learn.microsoft.com/en-us/windows/client-management/client-tools/windows-version-search
