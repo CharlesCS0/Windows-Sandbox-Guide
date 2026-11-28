@@ -8,13 +8,13 @@
 
 ### Command-line Interface (CLI) 
 
-Copy and paste this command in either PowerShell or Command Prompt
+Copy and paste this command in either PowerShell or Command Prompt:
 
 ```
 systeminfo | findstr /B /C:"OS Name" /B /C:"OS Version"
 ```
 
-The result should show a row that has contains the operating system version 
+The result should show a row that has contains the operating system version.
 
 ```
 OS Name:                       Microsoft Windows 11 Pro
@@ -35,7 +35,7 @@ Use the images below as reference points to help.
 
 # How to get to the Windows Features menu
 
-After confirming what version of the Windows Operating System you are running. Type the following in the search button
+After confirming what version of the Windows Operating System you are running. Type the following in the search button:
 ```
 Turn Windows features on or off
 ```
@@ -61,8 +61,21 @@ The default configuration should have 4gb (4096mb) ram and has no features like 
 
 # How to configure an .wsb file for your Windows Sandbox
 
+Open notepad and copy and paste:
+```
+<Configuration>
+
+</Configuration>
+```
+
+Your changes have to be within the opening/closing tags
+
+To explore the many different configuration you can create please go to -> https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
+
+Ensure the file is saved as .wsb
 
 # How to use your configuration
+
 
 
 # My configuration 
