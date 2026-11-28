@@ -10,14 +10,14 @@
 
 ![Settings](./Settings.png)
 
-![Windows 11 Pro](./Windows11Pro.png)
+![Windows 11 Pro](./Windows%2011%20Pro.png)
 
 
 # How to get to the Windows Features menu
 
-![Task Bar](./TaskBar.png)
+![Task Bar](./Task%20Bar.png)
 
-![Windows Features](./WindowsFeatures.png)
+![Windows Features](./Windows%20Features.png)
 
 # How to configure an .wsb file for your Windows Sandbox
 
