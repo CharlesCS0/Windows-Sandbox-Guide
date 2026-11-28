@@ -2,7 +2,7 @@
 
 - Windows Sandbox is not available for the home versions of Windows 10 or 11.
 
-- This guide uses images off a Windows 11 operating system and does have any reference images for Windows 10. The commands provided will work on Windows 10
+- This guide uses images off a Windows 11 operating system and does have any reference images for Windows 10. The commands provided will work on Windows 10.
 
 # Check for your system requirements
 
