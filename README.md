@@ -8,6 +8,8 @@
 
 # Check for your system requirements
 
+![Settings](./Settings.png)
+
 ![Windows 11 Pro](./Windows%2011%20Pro.png)
 
 
