@@ -42,6 +42,9 @@ After confirming what version of the Windows Operating System you are running. T
 Turn Windows features on or off
 ```
 
+A list will appear containing many enabled/disable features in your Windows operating system. You will need to located "Windows Sandbox" and ensure the box on the left side of it is either blue or been ticked.
+
+After enabling Windows Sandbox you will need to restart your system.
 
 ![Task Bar](./Task%20Bar.png)
 
