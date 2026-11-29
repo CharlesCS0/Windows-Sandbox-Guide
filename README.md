@@ -50,7 +50,7 @@ After enabling Windows Sandbox you will need to restart your system.
 
 # Testing if Windows Sandbox is on your system
 
-To test Windows Sandbox is in stored go to the search bar and type
+To test Windows Sandbox is installed go to the search bar and type
 ```
 Windows Sandbox
 ```
