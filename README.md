@@ -59,7 +59,7 @@ The default configuration should have 4gb (4096mb) ram and has no features like 
 
 ![Default](./Default.png)
 
-# How to configure an <kbd>.wsb</kbd> file for your Windows Sandbox
+# How to configure an .wsb file for your Windows Sandbox
 
 Open notepad and copy and paste:
 ```
