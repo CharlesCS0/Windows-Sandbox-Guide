@@ -59,7 +59,7 @@ The default configuration should have 4gb (4096mb) ram and has no features like 
 
 ![Default](./Default.png)
 
-# How to configure an .wsb file for your Windows Sandbox
+# How to configure an <kbd>.wsb</kbd> file for your Windows Sandbox
 
 Open notepad and copy and paste:
 ```
@@ -72,11 +72,11 @@ Your changes have to be within the opening/closing tags
 
 To explore the many different configuration you can create please go to -> https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
 
-Ensure the file is saved as .wsb
+Ensure the file is saved as <kbd>.wsb</kbd>
 
 # How to use your configuration
 
-The way to open your configuration is by finding the .wsb file and press open with and select 'Windows Sandbox'.
+The way to open your configuration is by finding the <kbd>.wsb</kbd> file and press open with and select 'Windows Sandbox'.
 
 ![Open](./Open.png)
 
@@ -84,6 +84,7 @@ The way to open your configuration is by finding the .wsb file and press open wi
 # My configuration 
 
 If you want to have a pre configured Windows Sandbox you can go to the link below:
+
 https://github.com/CharlesCS0/Windows-Sandbox-8GB
 
 # Links
