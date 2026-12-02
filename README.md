@@ -83,13 +83,27 @@ The way to open your configuration is by finding the <kbd>.wsb</kbd> file and pr
 
 # My configuration 
 
-If you want to have a pre configured Windows Sandbox you can go to the link below:
+Below is a file location you can give to Sandbox, however your files names may not be the same or in the same storage device.
 
-https://github.com/CharlesCS0/Windows-Sandbox-8GB
+```
+<Configuration>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>C:\Sandbox config\Files for sb</HostFolder>
+      <SandboxFolder>C:\Files</SandboxFolder>
+      <ReadOnly>false</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+</Configuration>
+```
+
+**Note: this is not in the custom configuration below 
+
+[Press here for a custom configuration](https://github.com/CharlesCS0/Windows-Sandbox-Guide)
 
 # Links
 
-Guide - https://github.com/CharlesCS0/Windows-Sandbox-Guide
+My configuration - https://github.com/CharlesCS0/Windows-Sandbox-Guide
 
 Microsoft - System Requirements - https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install
 
