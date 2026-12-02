@@ -70,7 +70,9 @@ Open notepad and copy and paste:
 
 Your changes have to be within the opening/closing tags
 
-To explore the many different configuration you can create please go to -> https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
+To explore the many different configuration you can create please go to the link below:
+
+https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
 
 Ensure the file is saved as <kbd>.wsb</kbd>
 
@@ -97,7 +99,7 @@ Below is a file location you can give to Sandbox, however your files names may n
 </Configuration>
 ```
 
-**Note: this is not in the custom configuration below 
+**Note: this is not in the custom configuration below**
 
 [Press here for a custom configuration](https://github.com/CharlesCS0/Windows-Sandbox-Guide)
 
